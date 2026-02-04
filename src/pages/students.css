@@ -1,0 +1,121 @@
+/* Students page styles */
+.students-card {
+  padding: 30px;
+  border-radius: 14px;
+  max-width: 1000px;
+  margin: 0 auto 30px auto; /* center card */
+  background: linear-gradient(180deg, #ffffff, #f8fbff);
+  border-left: 6px solid #2563eb;
+  box-shadow: 0 12px 30px rgba(2, 6, 23, 0.06);
+}
+
+.students-card h3 {
+  margin-bottom: 12px;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.students-table {
+  max-width: 900px;
+  margin: 12px auto;
+}
+
+.students-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(2, 6, 23, 0.06);
+}
+
+.students-table thead th {
+  padding: 14px 16px;
+  text-align: left;
+  color: white;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+}
+
+.students-table tbody td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  color: #0f172a;
+}
+
+.students-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+.students-table tbody tr:hover {
+  background: rgba(37, 99, 235, 0.04);
+}
+
+/* Name column */
+.name-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #06b6d4, #2563eb);
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+}
+.name-text strong {
+  display: block;
+}
+.muted {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.course-badge {
+  background: linear-gradient(90deg, #06b6d4, #2563eb);
+}
+.year-badge {
+  background: linear-gradient(90deg, #34d399, #06b6d4);
+}
+
+/* Center small elements */
+.table-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+@media (max-width: 780px) {
+  .students-card {
+    padding: 18px;
+  }
+  .avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+  .students-table {
+    max-width: 100%;
+  }
+}

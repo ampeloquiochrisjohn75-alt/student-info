@@ -1,0 +1,31 @@
+/* Home page styles */
+.home-card {
+  max-width: 900px;
+  margin: 20px auto 30px auto;
+  padding: 36px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #ffffff, #f7fbff);
+  border-left: 6px solid #1e40af;
+  box-shadow: 0 14px 36px rgba(2, 6, 23, 0.06);
+  text-align: center;
+}
+
+.home-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+.home-card p {
+  color: #374151;
+  margin-top: 8px;
+}
+
+.hero-emoji {
+  font-size: 28px;
+  margin-right: 8px;
+}
+
+@media (max-width: 700px) {
+  .home-card {
+    padding: 20px;
+  }
+}
